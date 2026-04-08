@@ -1227,7 +1227,7 @@ init_eps = len(init_data.get("episodes", [])) if init_data else 100
 init_eps = init_eps if init_eps > 0 else 100
 theme = GenomIQTheme()
 
-with gr.Blocks(theme=theme, title="GenomIQ — Scientific Discovery Lab", css=CUSTOM_CSS) as demo:
+with gr.Blocks(title="GenomIQ — Scientific Discovery Lab") as demo:
 
     # ── Header ────────────────────────────────────────────────────────────
     gr.HTML("""
@@ -1577,13 +1577,10 @@ with gr.Blocks(theme=theme, title="GenomIQ — Scientific Discovery Lab", css=CU
             chatbot = gr.Chatbot(
                 label="GenomIQ AI Scientist",
                 height=500,
-                type="messages",
-                bubble_full_width=False,
                 avatar_images=(
                     "https://ui-avatars.com/api/?name=U&background=f1f5f9&color=334155&rounded=true&bold=true",
                     "https://ui-avatars.com/api/?name=AI&background=6366f1&color=ffffff&rounded=true&bold=true"
                 ),
-                show_copy_button=True,
                 container=False,
             )
             with gr.Row():
@@ -1674,7 +1671,7 @@ async def reset_endpoint():
     return {"status": "success", "message": "Environment reset successfully"}
 
 # Mount Gradio to FastAPI
-app = gr.mount_gradio_app(app, demo, path="/")
+app = gr.mount_gradio_app(app, demo, path="/", theme=theme, css=CUSTOM_CSS)
 
 if __name__ == "__main__":
     uvicorn.run(app, host="0.0.0.0", port=7860)

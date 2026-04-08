@@ -1,16 +1,16 @@
 {
   "run_metadata": {
-    "timestamp": "2026-04-05T23:29:29.269217",
-    "elapsed_seconds": 0.02,
-    "domain": "gene_expression",
+    "timestamp": "2026-04-07T18:42:39.472451",
+    "elapsed_seconds": 0.05,
+    "domain": "synthetic_biology",
     "difficulty": "medium",
     "objective": "Identify Key Regulator Genes",
     "agent_type": "greedy",
     "num_episodes": 10,
     "max_steps": 50,
     "seed": 42,
-    "dataset_source": "synthetic",
-    "dataset_name": "",
+    "dataset_source": "preloaded",
+    "dataset_name": "rare_disease_panel",
     "noise_level": 2.0,
     "cost_tier": "mixed",
     "prior_knowledge": {
@@ -20,58 +20,58 @@
     }
   },
   "metrics": {
-    "success_rate": 0.7,
-    "avg_reward": 34.9,
-    "avg_score": 0.649,
-    "avg_steps": 15.5,
-    "avg_confidence": 0.764,
-    "max_score": 0.88,
-    "min_score": 0.35,
-    "max_reward": 51.0,
-    "min_reward": 3.8,
-    "total_successes": 7,
-    "total_failures": 3
+    "success_rate": 0.5,
+    "avg_reward": 25.23,
+    "avg_score": 0.621,
+    "avg_steps": 14.7,
+    "avg_confidence": 0.766,
+    "max_score": 0.718,
+    "min_score": 0.527,
+    "max_reward": 48.1,
+    "min_reward": 5.5,
+    "total_successes": 5,
+    "total_failures": 5
   },
   "gene_analysis": {
     "most_submitted_candidates": [
       {
-        "gene": "RAD51",
+        "gene": "SLC26A4",
         "count": 2
       },
       {
-        "gene": "ATM",
+        "gene": "CFTR_DEL",
         "count": 2
       },
       {
-        "gene": "TP53",
-        "count": 1
+        "gene": "ACVRL1",
+        "count": 2
       },
       {
-        "gene": "PIK3CA",
-        "count": 1
+        "gene": "CLCN5",
+        "count": 2
       },
       {
-        "gene": "MAPK3",
-        "count": 1
+        "gene": "COL7A1",
+        "count": 2
       },
       {
-        "gene": "KLF4",
-        "count": 1
+        "gene": "HEXA",
+        "count": 2
       },
       {
-        "gene": "NOTCH2",
-        "count": 1
+        "gene": "FBN1",
+        "count": 2
       },
       {
-        "gene": "GATA1",
-        "count": 1
+        "gene": "TSC1",
+        "count": 2
       },
       {
-        "gene": "CD40",
-        "count": 1
+        "gene": "ENG",
+        "count": 2
       },
       {
-        "gene": "CHEK2",
+        "gene": "NF2",
         "count": 1
       }
     ]
@@ -79,26 +79,26 @@
   "episodes": [
     {
       "episode": 1,
-      "reward": 42.5,
+      "reward": 5.5,
       "steps": 15,
-      "score": 0.696,
-      "success": true,
-      "final_confidence": 0.732,
+      "score": 0.53,
+      "success": false,
+      "final_confidence": 0.737,
       "true_targets": [
-        "TP53",
-        "PIK3CA",
-        "ABL1"
+        "NF2",
+        "COL7A1",
+        "ACVRL1"
       ],
       "submitted_candidates": [
-        "TP53",
-        "PIK3CA",
-        "MAPK3"
+        "NF2",
+        "SLC26A4",
+        "CFTR_DEL"
       ],
       "matrix_shape": [
-        50,
+        30,
         3
       ],
-      "last_hint": "Conference abstract mentions MAPK3, though replication studies are needed.",
+      "last_hint": "Recent study: NF2 may be a key regulator in the observed phenotype.",
       "kg_nodes": 3,
       "experiments_done": 8,
       "action_history": [
@@ -112,100 +112,100 @@
         {
           "step": 2,
           "action": 0,
-          "reward": 1.4,
-          "gene_tested": "TP53",
+          "reward": -2.1,
+          "gene_tested": "CFTR_DEL",
           "confidence": 0.1
         },
         {
           "step": 3,
           "action": 0,
-          "reward": -2.1,
-          "gene_tested": "BRCA2",
+          "reward": 1.4,
+          "gene_tested": "NF2",
           "confidence": 0.1
         },
         {
           "step": 4,
           "action": 3,
           "reward": 1.4,
-          "gene_tested": "BRCA2",
+          "gene_tested": "NF2",
           "confidence": 0.1
         },
         {
           "step": 5,
           "action": 0,
           "reward": -2.1,
-          "gene_tested": "MAPK3",
+          "gene_tested": "LRRK2",
           "confidence": 0.1
         },
         {
           "step": 6,
           "action": 0,
           "reward": -2.1,
-          "gene_tested": "FGF2",
+          "gene_tested": "SLC26A4",
           "confidence": 0.1
         },
         {
           "step": 7,
           "action": 3,
           "reward": 1.4,
-          "gene_tested": "FGF2",
+          "gene_tested": "SLC26A4",
           "confidence": 0.1
         },
         {
           "step": 8,
           "action": 0,
-          "reward": 1.4,
-          "gene_tested": "TP53",
+          "reward": -2.1,
+          "gene_tested": "SLC26A4",
           "confidence": 0.1
         },
         {
           "step": 9,
           "action": 0,
-          "reward": 1.4,
-          "gene_tested": "PIK3CA",
+          "reward": -2.1,
+          "gene_tested": "SLC26A4",
           "confidence": 0.1
         },
         {
           "step": 10,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "PIK3CA",
-          "confidence": 0.185
+          "gene_tested": "SLC26A4",
+          "confidence": 0.192
         },
         {
           "step": 11,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "PIK3CA",
-          "confidence": 0.298
+          "gene_tested": "SLC26A4",
+          "confidence": 0.306
         },
         {
           "step": 12,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "PIK3CA",
-          "confidence": 0.432
+          "gene_tested": "SLC26A4",
+          "confidence": 0.437
         },
         {
           "step": 13,
           "action": 1,
           "reward": 2.9,
-          "gene_tested": "TP53",
-          "confidence": 0.582
+          "gene_tested": "NF2",
+          "confidence": 0.587
         },
         {
           "step": 14,
           "action": 1,
           "reward": 2.9,
-          "gene_tested": "TP53",
-          "confidence": 0.732
+          "gene_tested": "NF2",
+          "confidence": 0.737
         },
         {
           "step": 15,
           "action": 5,
-          "reward": 19.9,
-          "gene_tested": "TP53",
-          "confidence": 0.732
+          "reward": -10.1,
+          "gene_tested": "NF2",
+          "confidence": 0.737
         }
       ],
       "hypothesis_history": [
@@ -216,283 +216,83 @@
         },
         {
           "step": 10,
-          "confidence": 0.185,
-          "hypothesis": "Top candidates: TP53, PIK3CA, FGF2 (conf=18%)"
+          "confidence": 0.192,
+          "hypothesis": "Top candidates: NF2, SLC26A4, LRRK2 (conf=19%)"
         },
         {
           "step": 11,
-          "confidence": 0.298,
-          "hypothesis": "Top candidates: TP53, PIK3CA, FGF2 (conf=30%)"
+          "confidence": 0.306,
+          "hypothesis": "Top candidates: NF2, SLC26A4, LRRK2 (conf=31%)"
         },
         {
           "step": 12,
-          "confidence": 0.432,
-          "hypothesis": "Top candidates: TP53, PIK3CA, FGF2 (conf=43%)"
+          "confidence": 0.437,
+          "hypothesis": "Top candidates: NF2, SLC26A4, LRRK2 (conf=44%)"
         },
         {
           "step": 13,
-          "confidence": 0.582,
-          "hypothesis": "qPCR validated TP53 (conf=58%)"
+          "confidence": 0.587,
+          "hypothesis": "qPCR validated NF2 (conf=59%)"
         },
         {
           "step": 14,
-          "confidence": 0.732,
-          "hypothesis": "qPCR validated TP53 (conf=73%)"
+          "confidence": 0.737,
+          "hypothesis": "qPCR validated NF2 (conf=74%)"
         }
       ],
       "knowledge_graph": {
         "nodes": [
-          "TP53",
-          "PIK3CA",
-          "BRCA2",
-          "FGF2",
-          "MAPK3"
+          "CFTR_DEL",
+          "NF2",
+          "LRRK2",
+          "SLC26A4"
         ],
         "edges": [
           {
-            "source": "BRCA2",
-            "target": "TP53",
+            "source": "CFTR_DEL",
+            "target": "NF2",
             "weight": 1
           },
           {
-            "source": "BRCA2",
-            "target": "MAPK3",
+            "source": "LRRK2",
+            "target": "NF2",
             "weight": 1
           },
           {
-            "source": "FGF2",
-            "target": "MAPK3",
+            "source": "LRRK2",
+            "target": "SLC26A4",
             "weight": 1
           },
           {
-            "source": "FGF2",
-            "target": "TP53",
+            "source": "NF2",
+            "target": "SLC26A4",
             "weight": 1
-          },
-          {
-            "source": "PIK3CA",
-            "target": "TP53",
-            "weight": 2
           }
         ]
       }
     },
     {
       "episode": 2,
-      "reward": 42.5,
+      "reward": 7.0,
       "steps": 15,
-      "score": 0.697,
-      "success": true,
-      "final_confidence": 0.739,
+      "score": 0.549,
+      "success": false,
+      "final_confidence": 0.83,
       "true_targets": [
-        "KLF4",
-        "GATA1",
-        "CREB1"
+        "FMR1",
+        "ACVRL1",
+        "PARK2"
       ],
       "submitted_candidates": [
-        "KLF4",
-        "NOTCH2",
-        "GATA1"
+        "ACVRL1",
+        "ATP7B",
+        "SLC6A3"
       ],
       "matrix_shape": [
-        50,
+        30,
         3
       ],
-      "last_hint": "Recent study: CREB1 may be a key regulator in the observed phenotype.",
-      "kg_nodes": 3,
-      "experiments_done": 8,
-      "action_history": [
-        {
-          "step": 1,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "\u2014",
-          "confidence": 0.1
-        },
-        {
-          "step": 2,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "GATA1",
-          "confidence": 0.1
-        },
-        {
-          "step": 3,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "KLF4",
-          "confidence": 0.1
-        },
-        {
-          "step": 4,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "KLF4",
-          "confidence": 0.1
-        },
-        {
-          "step": 5,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "GLUT1",
-          "confidence": 0.1
-        },
-        {
-          "step": 6,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "NOTCH2",
-          "confidence": 0.1
-        },
-        {
-          "step": 7,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "NOTCH2",
-          "confidence": 0.1
-        },
-        {
-          "step": 8,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "KLF4",
-          "confidence": 0.1
-        },
-        {
-          "step": 9,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "NOTCH2",
-          "confidence": 0.1
-        },
-        {
-          "step": 10,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "NOTCH2",
-          "confidence": 0.22
-        },
-        {
-          "step": 11,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "NOTCH2",
-          "confidence": 0.312
-        },
-        {
-          "step": 12,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "NOTCH2",
-          "confidence": 0.439
-        },
-        {
-          "step": 13,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "KLF4",
-          "confidence": 0.589
-        },
-        {
-          "step": 14,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "KLF4",
-          "confidence": 0.739
-        },
-        {
-          "step": 15,
-          "action": 5,
-          "reward": 19.9,
-          "gene_tested": "KLF4",
-          "confidence": 0.739
-        }
-      ],
-      "hypothesis_history": [
-        {
-          "step": 0,
-          "confidence": 0.1,
-          "hypothesis": "No hypothesis formed yet."
-        },
-        {
-          "step": 10,
-          "confidence": 0.22,
-          "hypothesis": "Top candidates: KLF4, NOTCH2, GATA1 (conf=22%)"
-        },
-        {
-          "step": 11,
-          "confidence": 0.312,
-          "hypothesis": "Top candidates: KLF4, NOTCH2, GATA1 (conf=31%)"
-        },
-        {
-          "step": 12,
-          "confidence": 0.439,
-          "hypothesis": "Top candidates: KLF4, NOTCH2, GATA1 (conf=44%)"
-        },
-        {
-          "step": 13,
-          "confidence": 0.589,
-          "hypothesis": "qPCR validated KLF4 (conf=59%)"
-        },
-        {
-          "step": 14,
-          "confidence": 0.739,
-          "hypothesis": "qPCR validated KLF4 (conf=74%)"
-        }
-      ],
-      "knowledge_graph": {
-        "nodes": [
-          "NOTCH2",
-          "GLUT1",
-          "KLF4",
-          "GATA1"
-        ],
-        "edges": [
-          {
-            "source": "GATA1",
-            "target": "KLF4",
-            "weight": 1
-          },
-          {
-            "source": "GLUT1",
-            "target": "KLF4",
-            "weight": 1
-          },
-          {
-            "source": "GLUT1",
-            "target": "NOTCH2",
-            "weight": 1
-          },
-          {
-            "source": "KLF4",
-            "target": "NOTCH2",
-            "weight": 3
-          }
-        ]
-      }
-    },
-    {
-      "episode": 3,
-      "reward": 47.5,
-      "steps": 15,
-      "score": 0.88,
-      "success": true,
-      "final_confidence": 0.822,
-      "true_targets": [
-        "CHEK2",
-        "SNAI1",
-        "CD40"
-      ],
-      "submitted_candidates": [
-        "CD40",
-        "CHEK2",
-        "SNAI1"
-      ],
-      "matrix_shape": [
-        50,
-        3
-      ],
-      "last_hint": "Published data indicates correlation between SNAI1 and the target condition.",
+      "last_hint": "Review article highlights FMR1 as a candidate in similar expression profiles.",
       "kg_nodes": 3,
       "experiments_done": 9,
       "action_history": [
@@ -507,293 +307,99 @@
           "step": 2,
           "action": 0,
           "reward": -2.1,
-          "gene_tested": "ETS1",
+          "gene_tested": "SLC6A3",
           "confidence": 0.1
         },
         {
           "step": 3,
           "action": 0,
           "reward": 1.4,
-          "gene_tested": "CD40",
+          "gene_tested": "ACVRL1",
           "confidence": 0.1
         },
         {
           "step": 4,
           "action": 3,
           "reward": 1.4,
-          "gene_tested": "CD40",
+          "gene_tested": "ACVRL1",
           "confidence": 0.1
         },
         {
           "step": 5,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "CHEK2",
-          "confidence": 0.1
-        },
-        {
-          "step": 6,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "CHEK2",
-          "confidence": 0.1
-        },
-        {
-          "step": 7,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "CHEK2",
-          "confidence": 0.1
-        },
-        {
-          "step": 8,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "SNAI1",
-          "confidence": 0.1
-        },
-        {
-          "step": 9,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "CD40",
-          "confidence": 0.1
-        },
-        {
-          "step": 10,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "CD40",
-          "confidence": 0.279
-        },
-        {
-          "step": 11,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "CD40",
-          "confidence": 0.372
-        },
-        {
-          "step": 12,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "CD40",
-          "confidence": 0.522
-        },
-        {
-          "step": 13,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "CD40",
-          "confidence": 0.672
-        },
-        {
-          "step": 14,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "CD40",
-          "confidence": 0.822
-        },
-        {
-          "step": 15,
-          "action": 5,
-          "reward": 19.9,
-          "gene_tested": "CD40",
-          "confidence": 0.822
-        }
-      ],
-      "hypothesis_history": [
-        {
-          "step": 0,
-          "confidence": 0.1,
-          "hypothesis": "No hypothesis formed yet."
-        },
-        {
-          "step": 10,
-          "confidence": 0.279,
-          "hypothesis": "Top candidates: CD40, CHEK2, SNAI1 (conf=28%)"
-        },
-        {
-          "step": 11,
-          "confidence": 0.372,
-          "hypothesis": "Top candidates: CD40, CHEK2, SNAI1 (conf=37%)"
-        },
-        {
-          "step": 12,
-          "confidence": 0.522,
-          "hypothesis": "qPCR validated CD40 (conf=52%)"
-        },
-        {
-          "step": 13,
-          "confidence": 0.672,
-          "hypothesis": "qPCR validated CD40 (conf=67%)"
-        },
-        {
-          "step": 14,
-          "confidence": 0.822,
-          "hypothesis": "qPCR validated CD40 (conf=82%)"
-        }
-      ],
-      "knowledge_graph": {
-        "nodes": [
-          "CHEK2",
-          "CD40",
-          "SNAI1",
-          "ETS1"
-        ],
-        "edges": [
-          {
-            "source": "CD40",
-            "target": "ETS1",
-            "weight": 1
-          },
-          {
-            "source": "CD40",
-            "target": "CHEK2",
-            "weight": 1
-          },
-          {
-            "source": "CHEK2",
-            "target": "SNAI1",
-            "weight": 1
-          },
-          {
-            "source": "CD40",
-            "target": "SNAI1",
-            "weight": 1
-          }
-        ]
-      }
-    },
-    {
-      "episode": 4,
-      "reward": 49.5,
-      "steps": 15,
-      "score": 0.709,
-      "success": true,
-      "final_confidence": 0.797,
-      "true_targets": [
-        "RAF1",
-        "CTNNB1",
-        "COL1A1"
-      ],
-      "submitted_candidates": [
-        "RAF1",
-        "COL1A1",
-        "TET1"
-      ],
-      "matrix_shape": [
-        50,
-        3
-      ],
-      "last_hint": "Published data indicates correlation between RAF1 and the target condition.",
-      "kg_nodes": 3,
-      "experiments_done": 8,
-      "action_history": [
-        {
-          "step": 1,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "\u2014",
-          "confidence": 0.1
-        },
-        {
-          "step": 2,
           "action": 0,
           "reward": -2.1,
-          "gene_tested": "TET1",
-          "confidence": 0.1
-        },
-        {
-          "step": 3,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "RAF1",
-          "confidence": 0.1
-        },
-        {
-          "step": 4,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "RAF1",
-          "confidence": 0.1
-        },
-        {
-          "step": 5,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "RAF1",
+          "gene_tested": "ATP7B",
           "confidence": 0.1
         },
         {
           "step": 6,
           "action": 0,
-          "reward": 1.4,
-          "gene_tested": "RAF1",
+          "reward": -2.1,
+          "gene_tested": "GBA",
           "confidence": 0.1
         },
         {
           "step": 7,
           "action": 3,
           "reward": 1.4,
-          "gene_tested": "RAF1",
+          "gene_tested": "GBA",
           "confidence": 0.1
         },
         {
           "step": 8,
           "action": 0,
-          "reward": 1.4,
-          "gene_tested": "COL1A1",
+          "reward": -2.1,
+          "gene_tested": "ATP7B",
           "confidence": 0.1
         },
         {
           "step": 9,
           "action": 0,
           "reward": 1.4,
-          "gene_tested": "COL1A1",
+          "gene_tested": "ACVRL1",
           "confidence": 0.1
         },
         {
           "step": 10,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "COL1A1",
-          "confidence": 0.202
+          "gene_tested": "ACVRL1",
+          "confidence": 0.201
         },
         {
           "step": 11,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "COL1A1",
-          "confidence": 0.341
+          "gene_tested": "ACVRL1",
+          "confidence": 0.38
         },
         {
           "step": 12,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "COL1A1",
-          "confidence": 0.497
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "ACVRL1",
+          "confidence": 0.53
         },
         {
           "step": 13,
           "action": 1,
           "reward": 2.9,
-          "gene_tested": "RAF1",
-          "confidence": 0.647
+          "gene_tested": "ACVRL1",
+          "confidence": 0.68
         },
         {
           "step": 14,
           "action": 1,
           "reward": 2.9,
-          "gene_tested": "RAF1",
-          "confidence": 0.797
+          "gene_tested": "ACVRL1",
+          "confidence": 0.83
         },
         {
           "step": 15,
           "action": 5,
-          "reward": 19.9,
-          "gene_tested": "RAF1",
-          "confidence": 0.797
+          "reward": -10.1,
+          "gene_tested": "ACVRL1",
+          "confidence": 0.83
         }
       ],
       "hypothesis_history": [
@@ -804,72 +410,78 @@
         },
         {
           "step": 10,
-          "confidence": 0.202,
-          "hypothesis": "Top candidates: RAF1, COL1A1, TET1 (conf=20%)"
+          "confidence": 0.201,
+          "hypothesis": "Top candidates: ACVRL1, ATP7B, SLC6A3 (conf=20%)"
         },
         {
           "step": 11,
-          "confidence": 0.341,
-          "hypothesis": "Top candidates: RAF1, COL1A1, TET1 (conf=34%)"
+          "confidence": 0.38,
+          "hypothesis": "Top candidates: ACVRL1, ATP7B, SLC6A3 (conf=38%)"
         },
         {
           "step": 12,
-          "confidence": 0.497,
-          "hypothesis": "Top candidates: RAF1, COL1A1, TET1 (conf=50%)"
+          "confidence": 0.53,
+          "hypothesis": "qPCR validated ACVRL1 (conf=53%)"
         },
         {
           "step": 13,
-          "confidence": 0.647,
-          "hypothesis": "qPCR validated RAF1 (conf=65%)"
+          "confidence": 0.68,
+          "hypothesis": "qPCR validated ACVRL1 (conf=68%)"
         },
         {
           "step": 14,
-          "confidence": 0.797,
-          "hypothesis": "qPCR validated RAF1 (conf=80%)"
+          "confidence": 0.83,
+          "hypothesis": "qPCR validated ACVRL1 (conf=83%)"
         }
       ],
       "knowledge_graph": {
         "nodes": [
-          "TET1",
-          "RAF1",
-          "COL1A1"
+          "GBA",
+          "SLC6A3",
+          "ACVRL1",
+          "ATP7B"
         ],
         "edges": [
           {
-            "source": "RAF1",
-            "target": "TET1",
+            "source": "ACVRL1",
+            "target": "SLC6A3",
             "weight": 1
           },
           {
-            "source": "COL1A1",
-            "target": "RAF1",
+            "source": "ACVRL1",
+            "target": "ATP7B",
+            "weight": 2
+          },
+          {
+            "source": "ATP7B",
+            "target": "GBA",
             "weight": 2
           }
         ]
       }
     },
     {
-      "episode": 5,
-      "reward": 3.8,
-      "steps": 17,
-      "score": 0.35,
-      "success": false,
-      "final_confidence": 0.731,
+      "episode": 3,
+      "reward": 44.0,
+      "steps": 15,
+      "score": 0.718,
+      "success": true,
+      "final_confidence": 0.843,
       "true_targets": [
-        "CDKN2A",
-        "JAK2",
-        "RHOA"
+        "FBN1",
+        "CLCN5",
+        "PINK1"
       ],
       "submitted_candidates": [
-        "RAD50",
-        "UBC",
-        "RAD51"
+        "PINK1",
+        "CLCN5",
+        "PARK2"
       ],
       "matrix_shape": [
-        50,
+        30,
         3
       ],
-      "last_hint": "Literature suggests RHOA shows elevated expression (mean=85.1) in this pathway.",
+      "last_hint": "Literature suggests FBN1 shows elevated expression (mean=11.5) in this pathway.",
       "kg_nodes": 3,
       "experiments_done": 9,
       "action_history": [
@@ -884,113 +496,1193 @@
           "step": 2,
           "action": 0,
           "reward": -2.1,
-          "gene_tested": "RAD50",
+          "gene_tested": "PARK2",
           "confidence": 0.1
         },
         {
           "step": 3,
           "action": 0,
-          "reward": -2.1,
-          "gene_tested": "UBC",
+          "reward": 1.4,
+          "gene_tested": "PINK1",
           "confidence": 0.1
         },
         {
           "step": 4,
           "action": 3,
           "reward": 1.4,
-          "gene_tested": "UBC",
+          "gene_tested": "PINK1",
           "confidence": 0.1
         },
         {
           "step": 5,
           "action": 0,
-          "reward": -2.1,
-          "gene_tested": "RAD50",
+          "reward": 1.4,
+          "gene_tested": "PINK1",
           "confidence": 0.1
         },
         {
           "step": 6,
           "action": 0,
-          "reward": -2.1,
-          "gene_tested": "RAD51",
+          "reward": 1.4,
+          "gene_tested": "CLCN5",
           "confidence": 0.1
         },
         {
           "step": 7,
           "action": 3,
           "reward": 1.4,
-          "gene_tested": "RAD51",
+          "gene_tested": "CLCN5",
           "confidence": 0.1
         },
         {
           "step": 8,
           "action": 0,
-          "reward": -2.1,
-          "gene_tested": "CPT1A",
+          "reward": 1.4,
+          "gene_tested": "PINK1",
           "confidence": 0.1
         },
         {
           "step": 9,
           "action": 0,
           "reward": -2.1,
-          "gene_tested": "RAD50",
+          "gene_tested": "GAA",
           "confidence": 0.1
         },
         {
           "step": 10,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "RAD50",
+          "gene_tested": "GAA",
+          "confidence": 0.276
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "GAA",
+          "confidence": 0.393
+        },
+        {
+          "step": 12,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "PINK1",
+          "confidence": 0.543
+        },
+        {
+          "step": 13,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "PINK1",
+          "confidence": 0.693
+        },
+        {
+          "step": 14,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "PINK1",
+          "confidence": 0.843
+        },
+        {
+          "step": 15,
+          "action": 5,
+          "reward": 19.9,
+          "gene_tested": "PINK1",
+          "confidence": 0.843
+        }
+      ],
+      "hypothesis_history": [
+        {
+          "step": 0,
+          "confidence": 0.1,
+          "hypothesis": "No hypothesis formed yet."
+        },
+        {
+          "step": 10,
+          "confidence": 0.276,
+          "hypothesis": "Top candidates: PINK1, CLCN5, PARK2 (conf=28%)"
+        },
+        {
+          "step": 11,
+          "confidence": 0.393,
+          "hypothesis": "Top candidates: PINK1, CLCN5, PARK2 (conf=39%)"
+        },
+        {
+          "step": 12,
+          "confidence": 0.543,
+          "hypothesis": "qPCR validated PINK1 (conf=54%)"
+        },
+        {
+          "step": 13,
+          "confidence": 0.693,
+          "hypothesis": "qPCR validated PINK1 (conf=69%)"
+        },
+        {
+          "step": 14,
+          "confidence": 0.843,
+          "hypothesis": "qPCR validated PINK1 (conf=84%)"
+        }
+      ],
+      "knowledge_graph": {
+        "nodes": [
+          "CLCN5",
+          "PARK2",
+          "PINK1",
+          "GAA"
+        ],
+        "edges": [
+          {
+            "source": "PARK2",
+            "target": "PINK1",
+            "weight": 1
+          },
+          {
+            "source": "CLCN5",
+            "target": "PINK1",
+            "weight": 2
+          },
+          {
+            "source": "GAA",
+            "target": "PINK1",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "episode": 4,
+      "reward": 44.0,
+      "steps": 15,
+      "score": 0.711,
+      "success": true,
+      "final_confidence": 0.809,
+      "true_targets": [
+        "GBA",
+        "COL7A1",
+        "SNCA"
+      ],
+      "submitted_candidates": [
+        "GBA",
+        "COL7A1",
+        "HEXA"
+      ],
+      "matrix_shape": [
+        30,
+        3
+      ],
+      "last_hint": "Review article highlights COL7A1 as a candidate in similar expression profiles.",
+      "kg_nodes": 3,
+      "experiments_done": 9,
+      "action_history": [
+        {
+          "step": 1,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "\u2014",
+          "confidence": 0.1
+        },
+        {
+          "step": 2,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "HEXA",
+          "confidence": 0.1
+        },
+        {
+          "step": 3,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "GBA",
+          "confidence": 0.1
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "GBA",
+          "confidence": 0.1
+        },
+        {
+          "step": 5,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "GBA",
+          "confidence": 0.1
+        },
+        {
+          "step": 6,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "ACVRL1",
+          "confidence": 0.1
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "ACVRL1",
+          "confidence": 0.1
+        },
+        {
+          "step": 8,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "COL7A1",
+          "confidence": 0.1
+        },
+        {
+          "step": 9,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "COL7A1",
+          "confidence": 0.1
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "COL7A1",
+          "confidence": 0.235
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "COL7A1",
+          "confidence": 0.359
+        },
+        {
+          "step": 12,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "COL7A1",
+          "confidence": 0.509
+        },
+        {
+          "step": 13,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "COL7A1",
+          "confidence": 0.659
+        },
+        {
+          "step": 14,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "COL7A1",
+          "confidence": 0.809
+        },
+        {
+          "step": 15,
+          "action": 5,
+          "reward": 19.9,
+          "gene_tested": "COL7A1",
+          "confidence": 0.809
+        }
+      ],
+      "hypothesis_history": [
+        {
+          "step": 0,
+          "confidence": 0.1,
+          "hypothesis": "No hypothesis formed yet."
+        },
+        {
+          "step": 10,
+          "confidence": 0.235,
+          "hypothesis": "Top candidates: COL7A1, GBA, ACVRL1 (conf=23%)"
+        },
+        {
+          "step": 11,
+          "confidence": 0.359,
+          "hypothesis": "Top candidates: COL7A1, GBA, ACVRL1 (conf=36%)"
+        },
+        {
+          "step": 12,
+          "confidence": 0.509,
+          "hypothesis": "qPCR validated COL7A1 (conf=51%)"
+        },
+        {
+          "step": 13,
+          "confidence": 0.659,
+          "hypothesis": "qPCR validated COL7A1 (conf=66%)"
+        },
+        {
+          "step": 14,
+          "confidence": 0.809,
+          "hypothesis": "qPCR validated COL7A1 (conf=81%)"
+        }
+      ],
+      "knowledge_graph": {
+        "nodes": [
+          "COL7A1",
+          "ACVRL1",
+          "HEXA",
+          "GBA"
+        ],
+        "edges": [
+          {
+            "source": "GBA",
+            "target": "HEXA",
+            "weight": 1
+          },
+          {
+            "source": "ACVRL1",
+            "target": "GBA",
+            "weight": 1
+          },
+          {
+            "source": "ACVRL1",
+            "target": "COL7A1",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "episode": 5,
+      "reward": 41.1,
+      "steps": 14,
+      "score": 0.698,
+      "success": true,
+      "final_confidence": 0.712,
+      "true_targets": [
+        "HTT",
+        "FBN1",
+        "CLCN5"
+      ],
+      "submitted_candidates": [
+        "FBN1",
+        "CLCN5",
+        "CFTR_DEL"
+      ],
+      "matrix_shape": [
+        30,
+        3
+      ],
+      "last_hint": "Published data indicates correlation between CLCN5 and the target condition.",
+      "kg_nodes": 3,
+      "experiments_done": 8,
+      "action_history": [
+        {
+          "step": 1,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "\u2014",
+          "confidence": 0.1
+        },
+        {
+          "step": 2,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "CFTR_DEL",
+          "confidence": 0.1
+        },
+        {
+          "step": 3,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "FBN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "FBN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 5,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "FBN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 6,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "SNCA",
+          "confidence": 0.1
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "SNCA",
+          "confidence": 0.1
+        },
+        {
+          "step": 8,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "CLCN5",
+          "confidence": 0.1
+        },
+        {
+          "step": 9,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "FBN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "FBN1",
+          "confidence": 0.265
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "FBN1",
+          "confidence": 0.412
+        },
+        {
+          "step": 12,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "FBN1",
+          "confidence": 0.562
+        },
+        {
+          "step": 13,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "FBN1",
+          "confidence": 0.712
+        },
+        {
+          "step": 14,
+          "action": 5,
+          "reward": 19.9,
+          "gene_tested": "FBN1",
+          "confidence": 0.712
+        }
+      ],
+      "hypothesis_history": [
+        {
+          "step": 0,
+          "confidence": 0.1,
+          "hypothesis": "No hypothesis formed yet."
+        },
+        {
+          "step": 10,
+          "confidence": 0.265,
+          "hypothesis": "Top candidates: FBN1, CLCN5, CFTR_DEL (conf=27%)"
+        },
+        {
+          "step": 11,
+          "confidence": 0.412,
+          "hypothesis": "Top candidates: FBN1, CLCN5, CFTR_DEL (conf=41%)"
+        },
+        {
+          "step": 12,
+          "confidence": 0.562,
+          "hypothesis": "qPCR validated FBN1 (conf=56%)"
+        },
+        {
+          "step": 13,
+          "confidence": 0.712,
+          "hypothesis": "qPCR validated FBN1 (conf=71%)"
+        }
+      ],
+      "knowledge_graph": {
+        "nodes": [
+          "CLCN5",
+          "CFTR_DEL",
+          "FBN1",
+          "SNCA"
+        ],
+        "edges": [
+          {
+            "source": "CFTR_DEL",
+            "target": "FBN1",
+            "weight": 1
+          },
+          {
+            "source": "FBN1",
+            "target": "SNCA",
+            "weight": 1
+          },
+          {
+            "source": "CLCN5",
+            "target": "SNCA",
+            "weight": 1
+          },
+          {
+            "source": "CLCN5",
+            "target": "FBN1",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "episode": 6,
+      "reward": 11.1,
+      "steps": 14,
+      "score": 0.536,
+      "success": false,
+      "final_confidence": 0.739,
+      "true_targets": [
+        "FMR1",
+        "TSC2",
+        "COL7A1"
+      ],
+      "submitted_candidates": [
+        "TSC2",
+        "SLC12A3",
+        "ACVRL1"
+      ],
+      "matrix_shape": [
+        30,
+        3
+      ],
+      "last_hint": "Recent study: TSC2 may be a key regulator in the observed phenotype.",
+      "kg_nodes": 3,
+      "experiments_done": 8,
+      "action_history": [
+        {
+          "step": 1,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "\u2014",
+          "confidence": 0.1
+        },
+        {
+          "step": 2,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "SLC12A3",
+          "confidence": 0.1
+        },
+        {
+          "step": 3,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC2",
+          "confidence": 0.1
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "TSC2",
+          "confidence": 0.1
+        },
+        {
+          "step": 5,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC2",
+          "confidence": 0.1
+        },
+        {
+          "step": 6,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC2",
+          "confidence": 0.1
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "TSC2",
+          "confidence": 0.1
+        },
+        {
+          "step": 8,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "ACVRL1",
+          "confidence": 0.1
+        },
+        {
+          "step": 9,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC2",
+          "confidence": 0.1
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "TSC2",
+          "confidence": 0.271
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "TSC2",
+          "confidence": 0.439
+        },
+        {
+          "step": 12,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "TSC2",
+          "confidence": 0.589
+        },
+        {
+          "step": 13,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "TSC2",
+          "confidence": 0.739
+        },
+        {
+          "step": 14,
+          "action": 5,
+          "reward": -10.1,
+          "gene_tested": "TSC2",
+          "confidence": 0.739
+        }
+      ],
+      "hypothesis_history": [
+        {
+          "step": 0,
+          "confidence": 0.1,
+          "hypothesis": "No hypothesis formed yet."
+        },
+        {
+          "step": 10,
+          "confidence": 0.271,
+          "hypothesis": "Top candidates: TSC2, SLC12A3, ACVRL1 (conf=27%)"
+        },
+        {
+          "step": 11,
+          "confidence": 0.439,
+          "hypothesis": "Top candidates: TSC2, SLC12A3, ACVRL1 (conf=44%)"
+        },
+        {
+          "step": 12,
+          "confidence": 0.589,
+          "hypothesis": "qPCR validated TSC2 (conf=59%)"
+        },
+        {
+          "step": 13,
+          "confidence": 0.739,
+          "hypothesis": "qPCR validated TSC2 (conf=74%)"
+        }
+      ],
+      "knowledge_graph": {
+        "nodes": [
+          "TSC2",
+          "SLC12A3",
+          "ACVRL1"
+        ],
+        "edges": [
+          {
+            "source": "SLC12A3",
+            "target": "TSC2",
+            "weight": 1
+          },
+          {
+            "source": "ACVRL1",
+            "target": "TSC2",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "episode": 7,
+      "reward": 48.1,
+      "steps": 14,
+      "score": 0.696,
+      "success": true,
+      "final_confidence": 0.702,
+      "true_targets": [
+        "SMN1",
+        "TSC1",
+        "PINK1"
+      ],
+      "submitted_candidates": [
+        "TSC1",
+        "SMN1"
+      ],
+      "matrix_shape": [
+        30,
+        3
+      ],
+      "last_hint": "Conference abstract mentions SNCA, though replication studies are needed.",
+      "kg_nodes": 3,
+      "experiments_done": 8,
+      "action_history": [
+        {
+          "step": 1,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "\u2014",
+          "confidence": 0.1
+        },
+        {
+          "step": 2,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC1",
+          "confidence": 0.1
+        },
+        {
+          "step": 3,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC1",
+          "confidence": 0.1
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "TSC1",
+          "confidence": 0.1
+        },
+        {
+          "step": 5,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC1",
+          "confidence": 0.1
+        },
+        {
+          "step": 6,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "SMN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "SMN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 8,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC1",
+          "confidence": 0.1
+        },
+        {
+          "step": 9,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC1",
+          "confidence": 0.1
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "TSC1",
+          "confidence": 0.268
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "TSC1",
+          "confidence": 0.402
+        },
+        {
+          "step": 12,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "TSC1",
+          "confidence": 0.552
+        },
+        {
+          "step": 13,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "TSC1",
+          "confidence": 0.702
+        },
+        {
+          "step": 14,
+          "action": 5,
+          "reward": 19.9,
+          "gene_tested": "TSC1",
+          "confidence": 0.702
+        }
+      ],
+      "hypothesis_history": [
+        {
+          "step": 0,
+          "confidence": 0.1,
+          "hypothesis": "No hypothesis formed yet."
+        },
+        {
+          "step": 10,
+          "confidence": 0.268,
+          "hypothesis": "Top candidates: TSC1, SMN1 (conf=27%)"
+        },
+        {
+          "step": 11,
+          "confidence": 0.402,
+          "hypothesis": "Top candidates: TSC1, SMN1 (conf=40%)"
+        },
+        {
+          "step": 12,
+          "confidence": 0.552,
+          "hypothesis": "qPCR validated TSC1 (conf=55%)"
+        },
+        {
+          "step": 13,
+          "confidence": 0.702,
+          "hypothesis": "qPCR validated TSC1 (conf=70%)"
+        }
+      ],
+      "knowledge_graph": {
+        "nodes": [
+          "SMN1",
+          "TSC1"
+        ],
+        "edges": [
+          {
+            "source": "SMN1",
+            "target": "TSC1",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "episode": 8,
+      "reward": 5.5,
+      "steps": 15,
+      "score": 0.527,
+      "success": false,
+      "final_confidence": 0.722,
+      "true_targets": [
+        "CLCN5",
+        "OCRL",
+        "SLC26A4"
+      ],
+      "submitted_candidates": [
+        "FBN1",
+        "SLC26A4",
+        "ENG"
+      ],
+      "matrix_shape": [
+        30,
+        3
+      ],
+      "last_hint": "Conference abstract mentions DMD, though replication studies are needed.",
+      "kg_nodes": 3,
+      "experiments_done": 8,
+      "action_history": [
+        {
+          "step": 1,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "\u2014",
+          "confidence": 0.1
+        },
+        {
+          "step": 2,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "ENG",
+          "confidence": 0.1
+        },
+        {
+          "step": 3,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "FBN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "FBN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 5,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "SLC26A4",
+          "confidence": 0.1
+        },
+        {
+          "step": 6,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "FBN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "FBN1",
+          "confidence": 0.1
+        },
+        {
+          "step": 8,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "COL7A1",
+          "confidence": 0.1
+        },
+        {
+          "step": 9,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "FMR1",
+          "confidence": 0.1
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "FMR1",
+          "confidence": 0.184
+        },
+        {
+          "step": 11,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "FMR1",
+          "confidence": 0.281
+        },
+        {
+          "step": 12,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "FMR1",
+          "confidence": 0.422
+        },
+        {
+          "step": 13,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "SLC26A4",
+          "confidence": 0.572
+        },
+        {
+          "step": 14,
+          "action": 1,
+          "reward": 2.9,
+          "gene_tested": "SLC26A4",
+          "confidence": 0.722
+        },
+        {
+          "step": 15,
+          "action": 5,
+          "reward": -10.1,
+          "gene_tested": "SLC26A4",
+          "confidence": 0.722
+        }
+      ],
+      "hypothesis_history": [
+        {
+          "step": 0,
+          "confidence": 0.1,
+          "hypothesis": "No hypothesis formed yet."
+        },
+        {
+          "step": 10,
+          "confidence": 0.184,
+          "hypothesis": "Top candidates: SLC26A4, FBN1, FMR1 (conf=18%)"
+        },
+        {
+          "step": 11,
+          "confidence": 0.281,
+          "hypothesis": "Top candidates: SLC26A4, FBN1, FMR1 (conf=28%)"
+        },
+        {
+          "step": 12,
+          "confidence": 0.422,
+          "hypothesis": "Top candidates: SLC26A4, FBN1, FMR1 (conf=42%)"
+        },
+        {
+          "step": 13,
+          "confidence": 0.572,
+          "hypothesis": "qPCR validated SLC26A4 (conf=57%)"
+        },
+        {
+          "step": 14,
+          "confidence": 0.722,
+          "hypothesis": "qPCR validated SLC26A4 (conf=72%)"
+        }
+      ],
+      "knowledge_graph": {
+        "nodes": [
+          "FMR1",
+          "SLC26A4",
+          "COL7A1",
+          "FBN1",
+          "ENG"
+        ],
+        "edges": [
+          {
+            "source": "ENG",
+            "target": "FBN1",
+            "weight": 1
+          },
+          {
+            "source": "FBN1",
+            "target": "SLC26A4",
+            "weight": 2
+          },
+          {
+            "source": "COL7A1",
+            "target": "FBN1",
+            "weight": 1
+          },
+          {
+            "source": "COL7A1",
+            "target": "FMR1",
+            "weight": 1
+          },
+          {
+            "source": "FMR1",
+            "target": "SLC26A4",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "episode": 9,
+      "reward": 5.5,
+      "steps": 15,
+      "score": 0.534,
+      "success": false,
+      "final_confidence": 0.756,
+      "true_targets": [
+        "TSC1",
+        "LRRK2",
+        "GJB2"
+      ],
+      "submitted_candidates": [
+        "HEXA",
+        "TSC1"
+      ],
+      "matrix_shape": [
+        30,
+        3
+      ],
+      "last_hint": "Recent study: TSC1 may be a key regulator in the observed phenotype.",
+      "kg_nodes": 3,
+      "experiments_done": 8,
+      "action_history": [
+        {
+          "step": 1,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "\u2014",
+          "confidence": 0.1
+        },
+        {
+          "step": 2,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "HEXA",
+          "confidence": 0.1
+        },
+        {
+          "step": 3,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "HEXA",
+          "confidence": 0.1
+        },
+        {
+          "step": 4,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "HEXA",
+          "confidence": 0.1
+        },
+        {
+          "step": 5,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "HEXA",
+          "confidence": 0.1
+        },
+        {
+          "step": 6,
+          "action": 0,
+          "reward": 1.4,
+          "gene_tested": "TSC1",
+          "confidence": 0.1
+        },
+        {
+          "step": 7,
+          "action": 3,
+          "reward": 1.4,
+          "gene_tested": "TSC1",
+          "confidence": 0.1
+        },
+        {
+          "step": 8,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "HEXA",
+          "confidence": 0.1
+        },
+        {
+          "step": 9,
+          "action": 0,
+          "reward": -2.1,
+          "gene_tested": "HEXA",
+          "confidence": 0.1
+        },
+        {
+          "step": 10,
+          "action": 2,
+          "reward": 4.9,
+          "gene_tested": "HEXA",
           "confidence": 0.183
         },
         {
           "step": 11,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "RAD50",
-          "confidence": 0.335
+          "gene_tested": "HEXA",
+          "confidence": 0.338
         },
         {
           "step": 12,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "RAD50",
-          "confidence": 0.426
+          "gene_tested": "HEXA",
+          "confidence": 0.456
         },
         {
           "step": 13,
           "action": 1,
-          "reward": 0.9,
-          "gene_tested": "RAD50",
-          "confidence": 0.476
+          "reward": 2.9,
+          "gene_tested": "TSC1",
+          "confidence": 0.606
         },
         {
           "step": 14,
           "action": 1,
-          "reward": 0.9,
-          "gene_tested": "RAD50",
-          "confidence": 0.526
+          "reward": 2.9,
+          "gene_tested": "TSC1",
+          "confidence": 0.756
         },
         {
           "step": 15,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "RAD50",
-          "confidence": 0.681
-        },
-        {
-          "step": 16,
-          "action": 1,
-          "reward": 0.9,
-          "gene_tested": "RAD50",
-          "confidence": 0.731
-        },
-        {
-          "step": 17,
           "action": 5,
           "reward": -10.1,
-          "gene_tested": "RAD50",
-          "confidence": 0.731
+          "gene_tested": "TSC1",
+          "confidence": 0.756
         }
       ],
       "hypothesis_history": [
@@ -1002,890 +1694,65 @@
         {
           "step": 10,
           "confidence": 0.183,
-          "hypothesis": "Top candidates: RAD50, RAD51, UBC (conf=18%)"
-        },
-        {
-          "step": 11,
-          "confidence": 0.335,
-          "hypothesis": "Top candidates: RAD50, RAD51, UBC (conf=34%)"
-        },
-        {
-          "step": 12,
-          "confidence": 0.426,
-          "hypothesis": "Top candidates: RAD50, RAD51, UBC (conf=43%)"
-        },
-        {
-          "step": 13,
-          "confidence": 0.476,
-          "hypothesis": "qPCR validated RAD50 (conf=48%)"
-        },
-        {
-          "step": 14,
-          "confidence": 0.526,
-          "hypothesis": "qPCR validated RAD50 (conf=53%)"
-        },
-        {
-          "step": 15,
-          "confidence": 0.681,
-          "hypothesis": "Top candidates: RAD50, RAD51, UBC (conf=68%)"
-        },
-        {
-          "step": 16,
-          "confidence": 0.731,
-          "hypothesis": "qPCR validated RAD50 (conf=73%)"
-        }
-      ],
-      "knowledge_graph": {
-        "nodes": [
-          "RAD51",
-          "UBC",
-          "CPT1A",
-          "RAD50"
-        ],
-        "edges": [
-          {
-            "source": "RAD50",
-            "target": "UBC",
-            "weight": 2
-          },
-          {
-            "source": "RAD50",
-            "target": "RAD51",
-            "weight": 1
-          },
-          {
-            "source": "CPT1A",
-            "target": "RAD51",
-            "weight": 1
-          },
-          {
-            "source": "CPT1A",
-            "target": "RAD50",
-            "weight": 1
-          }
-        ]
-      }
-    },
-    {
-      "episode": 6,
-      "reward": 42.5,
-      "steps": 15,
-      "score": 0.712,
-      "success": true,
-      "final_confidence": 0.814,
-      "true_targets": [
-        "PIK3CA",
-        "ATM",
-        "SRC"
-      ],
-      "submitted_candidates": [
-        "ATM",
-        "CD28",
-        "SRC"
-      ],
-      "matrix_shape": [
-        50,
-        3
-      ],
-      "last_hint": "Published data indicates correlation between SRC and the target condition.",
-      "kg_nodes": 3,
-      "experiments_done": 8,
-      "action_history": [
-        {
-          "step": 1,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "\u2014",
-          "confidence": 0.1
-        },
-        {
-          "step": 2,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "ATM",
-          "confidence": 0.1
-        },
-        {
-          "step": 3,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "LEF1",
-          "confidence": 0.1
-        },
-        {
-          "step": 4,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "LEF1",
-          "confidence": 0.1
-        },
-        {
-          "step": 5,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "GLUT1",
-          "confidence": 0.1
-        },
-        {
-          "step": 6,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "ATM",
-          "confidence": 0.1
-        },
-        {
-          "step": 7,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "ATM",
-          "confidence": 0.1
-        },
-        {
-          "step": 8,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "CD28",
-          "confidence": 0.1
-        },
-        {
-          "step": 9,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "SRC",
-          "confidence": 0.1
-        },
-        {
-          "step": 10,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "SRC",
-          "confidence": 0.227
-        },
-        {
-          "step": 11,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "SRC",
-          "confidence": 0.337
-        },
-        {
-          "step": 12,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "SRC",
-          "confidence": 0.514
-        },
-        {
-          "step": 13,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "ATM",
-          "confidence": 0.664
-        },
-        {
-          "step": 14,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "ATM",
-          "confidence": 0.814
-        },
-        {
-          "step": 15,
-          "action": 5,
-          "reward": 19.9,
-          "gene_tested": "ATM",
-          "confidence": 0.814
-        }
-      ],
-      "hypothesis_history": [
-        {
-          "step": 0,
-          "confidence": 0.1,
-          "hypothesis": "No hypothesis formed yet."
-        },
-        {
-          "step": 10,
-          "confidence": 0.227,
-          "hypothesis": "Top candidates: ATM, LEF1, SRC (conf=23%)"
-        },
-        {
-          "step": 11,
-          "confidence": 0.337,
-          "hypothesis": "Top candidates: ATM, LEF1, SRC (conf=34%)"
-        },
-        {
-          "step": 12,
-          "confidence": 0.514,
-          "hypothesis": "Top candidates: ATM, LEF1, SRC (conf=51%)"
-        },
-        {
-          "step": 13,
-          "confidence": 0.664,
-          "hypothesis": "qPCR validated ATM (conf=66%)"
-        },
-        {
-          "step": 14,
-          "confidence": 0.814,
-          "hypothesis": "qPCR validated ATM (conf=81%)"
-        }
-      ],
-      "knowledge_graph": {
-        "nodes": [
-          "SRC",
-          "LEF1",
-          "CD28",
-          "ATM",
-          "GLUT1"
-        ],
-        "edges": [
-          {
-            "source": "ATM",
-            "target": "LEF1",
-            "weight": 1
-          },
-          {
-            "source": "GLUT1",
-            "target": "LEF1",
-            "weight": 1
-          },
-          {
-            "source": "ATM",
-            "target": "GLUT1",
-            "weight": 1
-          },
-          {
-            "source": "ATM",
-            "target": "CD28",
-            "weight": 1
-          },
-          {
-            "source": "CD28",
-            "target": "SRC",
-            "weight": 1
-          },
-          {
-            "source": "ATM",
-            "target": "SRC",
-            "weight": 1
-          }
-        ]
-      }
-    },
-    {
-      "episode": 7,
-      "reward": 16.0,
-      "steps": 15,
-      "score": 0.529,
-      "success": false,
-      "final_confidence": 0.734,
-      "true_targets": [
-        "ATM",
-        "AKT1",
-        "TCF7"
-      ],
-      "submitted_candidates": [
-        "ATM",
-        "MSH2"
-      ],
-      "matrix_shape": [
-        50,
-        3
-      ],
-      "last_hint": "Published data indicates correlation between AKT1 and the target condition.",
-      "kg_nodes": 3,
-      "experiments_done": 8,
-      "action_history": [
-        {
-          "step": 1,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "\u2014",
-          "confidence": 0.1
-        },
-        {
-          "step": 2,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "ATM",
-          "confidence": 0.1
-        },
-        {
-          "step": 3,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "ATM",
-          "confidence": 0.1
-        },
-        {
-          "step": 4,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "ATM",
-          "confidence": 0.1
-        },
-        {
-          "step": 5,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "ATM",
-          "confidence": 0.1
-        },
-        {
-          "step": 6,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "ATM",
-          "confidence": 0.1
-        },
-        {
-          "step": 7,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "ATM",
-          "confidence": 0.1
-        },
-        {
-          "step": 8,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "MSH2",
-          "confidence": 0.1
-        },
-        {
-          "step": 9,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "MSH2",
-          "confidence": 0.1
-        },
-        {
-          "step": 10,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "MSH2",
-          "confidence": 0.208
-        },
-        {
-          "step": 11,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "MSH2",
-          "confidence": 0.291
-        },
-        {
-          "step": 12,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "MSH2",
-          "confidence": 0.434
-        },
-        {
-          "step": 13,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "ATM",
-          "confidence": 0.584
-        },
-        {
-          "step": 14,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "ATM",
-          "confidence": 0.734
-        },
-        {
-          "step": 15,
-          "action": 5,
-          "reward": -10.1,
-          "gene_tested": "ATM",
-          "confidence": 0.734
-        }
-      ],
-      "hypothesis_history": [
-        {
-          "step": 0,
-          "confidence": 0.1,
-          "hypothesis": "No hypothesis formed yet."
-        },
-        {
-          "step": 10,
-          "confidence": 0.208,
-          "hypothesis": "Top candidates: ATM, MSH2 (conf=21%)"
-        },
-        {
-          "step": 11,
-          "confidence": 0.291,
-          "hypothesis": "Top candidates: ATM, MSH2 (conf=29%)"
-        },
-        {
-          "step": 12,
-          "confidence": 0.434,
-          "hypothesis": "Top candidates: ATM, MSH2 (conf=43%)"
-        },
-        {
-          "step": 13,
-          "confidence": 0.584,
-          "hypothesis": "qPCR validated ATM (conf=58%)"
-        },
-        {
-          "step": 14,
-          "confidence": 0.734,
-          "hypothesis": "qPCR validated ATM (conf=73%)"
-        }
-      ],
-      "knowledge_graph": {
-        "nodes": [
-          "ATM",
-          "MSH2"
-        ],
-        "edges": [
-          {
-            "source": "ATM",
-            "target": "MSH2",
-            "weight": 2
-          }
-        ]
-      }
-    },
-    {
-      "episode": 8,
-      "reward": 46.0,
-      "steps": 15,
-      "score": 0.692,
-      "success": true,
-      "final_confidence": 0.715,
-      "true_targets": [
-        "RAD51",
-        "XIAP",
-        "MDM2"
-      ],
-      "submitted_candidates": [
-        "RAD51",
-        "XIAP",
-        "CDC25A"
-      ],
-      "matrix_shape": [
-        50,
-        3
-      ],
-      "last_hint": "Preliminary evidence links SRC to the pathway, but results are inconclusive.",
-      "kg_nodes": 3,
-      "experiments_done": 8,
-      "action_history": [
-        {
-          "step": 1,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "\u2014",
-          "confidence": 0.1
-        },
-        {
-          "step": 2,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "RAD51",
-          "confidence": 0.1
-        },
-        {
-          "step": 3,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "RAD51",
-          "confidence": 0.1
-        },
-        {
-          "step": 4,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "RAD51",
-          "confidence": 0.1
-        },
-        {
-          "step": 5,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "CDC25A",
-          "confidence": 0.1
-        },
-        {
-          "step": 6,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "XIAP",
-          "confidence": 0.1
-        },
-        {
-          "step": 7,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "XIAP",
-          "confidence": 0.1
-        },
-        {
-          "step": 8,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "IL10",
-          "confidence": 0.1
-        },
-        {
-          "step": 9,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "XIAP",
-          "confidence": 0.1
-        },
-        {
-          "step": 10,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "XIAP",
-          "confidence": 0.204
-        },
-        {
-          "step": 11,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "XIAP",
-          "confidence": 0.323
-        },
-        {
-          "step": 12,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "XIAP",
-          "confidence": 0.415
-        },
-        {
-          "step": 13,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "RAD51",
-          "confidence": 0.565
-        },
-        {
-          "step": 14,
-          "action": 1,
-          "reward": 2.9,
-          "gene_tested": "RAD51",
-          "confidence": 0.715
-        },
-        {
-          "step": 15,
-          "action": 5,
-          "reward": 19.9,
-          "gene_tested": "RAD51",
-          "confidence": 0.715
-        }
-      ],
-      "hypothesis_history": [
-        {
-          "step": 0,
-          "confidence": 0.1,
-          "hypothesis": "No hypothesis formed yet."
-        },
-        {
-          "step": 10,
-          "confidence": 0.204,
-          "hypothesis": "Top candidates: RAD51, XIAP, CDC25A (conf=20%)"
-        },
-        {
-          "step": 11,
-          "confidence": 0.323,
-          "hypothesis": "Top candidates: RAD51, XIAP, CDC25A (conf=32%)"
-        },
-        {
-          "step": 12,
-          "confidence": 0.415,
-          "hypothesis": "Top candidates: RAD51, XIAP, CDC25A (conf=41%)"
-        },
-        {
-          "step": 13,
-          "confidence": 0.565,
-          "hypothesis": "qPCR validated RAD51 (conf=56%)"
-        },
-        {
-          "step": 14,
-          "confidence": 0.715,
-          "hypothesis": "qPCR validated RAD51 (conf=71%)"
-        }
-      ],
-      "knowledge_graph": {
-        "nodes": [
-          "RAD51",
-          "XIAP",
-          "IL10",
-          "CDC25A"
-        ],
-        "edges": [
-          {
-            "source": "CDC25A",
-            "target": "RAD51",
-            "weight": 1
-          },
-          {
-            "source": "CDC25A",
-            "target": "XIAP",
-            "weight": 1
-          },
-          {
-            "source": "IL10",
-            "target": "XIAP",
-            "weight": 2
-          },
-          {
-            "source": "RAD51",
-            "target": "XIAP",
-            "weight": 1
-          }
-        ]
-      }
-    },
-    {
-      "episode": 9,
-      "reward": 7.7,
-      "steps": 18,
-      "score": 0.507,
-      "success": false,
-      "final_confidence": 0.71,
-      "true_targets": [
-        "HIF1A",
-        "ZEB1",
-        "MGMT"
-      ],
-      "submitted_candidates": [
-        "ARNT",
-        "ZEB1",
-        "FEN1"
-      ],
-      "matrix_shape": [
-        50,
-        3
-      ],
-      "last_hint": "Literature suggests ZEB1 shows elevated expression (mean=30.0) in this pathway.",
-      "kg_nodes": 3,
-      "experiments_done": 11,
-      "action_history": [
-        {
-          "step": 1,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "\u2014",
-          "confidence": 0.1
-        },
-        {
-          "step": 2,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "ARNT",
-          "confidence": 0.1
-        },
-        {
-          "step": 3,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "ARNT",
-          "confidence": 0.1
-        },
-        {
-          "step": 4,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "ARNT",
-          "confidence": 0.1
-        },
-        {
-          "step": 5,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "ZEB1",
-          "confidence": 0.1
-        },
-        {
-          "step": 6,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "FEN1",
-          "confidence": 0.1
-        },
-        {
-          "step": 7,
-          "action": 3,
-          "reward": 1.4,
-          "gene_tested": "FEN1",
-          "confidence": 0.1
-        },
-        {
-          "step": 8,
-          "action": 0,
-          "reward": -2.1,
-          "gene_tested": "ARNT",
-          "confidence": 0.1
-        },
-        {
-          "step": 9,
-          "action": 0,
-          "reward": 1.4,
-          "gene_tested": "ZEB1",
-          "confidence": 0.1
-        },
-        {
-          "step": 10,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "ZEB1",
-          "confidence": 0.193
-        },
-        {
-          "step": 11,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "ZEB1",
-          "confidence": 0.338
-        },
-        {
-          "step": 12,
-          "action": 2,
-          "reward": 4.9,
-          "gene_tested": "ZEB1",
-          "confidence": 0.46
-        },
-        {
-          "step": 13,
-          "action": 1,
-          "reward": 0.9,
-          "gene_tested": "ARNT",
-          "confidence": 0.51
-        },
-        {
-          "step": 14,
-          "action": 1,
-          "reward": 0.9,
-          "gene_tested": "ARNT",
-          "confidence": 0.56
-        },
-        {
-          "step": 15,
-          "action": 1,
-          "reward": 0.9,
-          "gene_tested": "ARNT",
-          "confidence": 0.61
-        },
-        {
-          "step": 16,
-          "action": 1,
-          "reward": 0.9,
-          "gene_tested": "ARNT",
-          "confidence": 0.66
-        },
-        {
-          "step": 17,
-          "action": 1,
-          "reward": 0.9,
-          "gene_tested": "ARNT",
-          "confidence": 0.71
-        },
-        {
-          "step": 18,
-          "action": 5,
-          "reward": -10.1,
-          "gene_tested": "ARNT",
-          "confidence": 0.71
-        }
-      ],
-      "hypothesis_history": [
-        {
-          "step": 0,
-          "confidence": 0.1,
-          "hypothesis": "No hypothesis formed yet."
-        },
-        {
-          "step": 10,
-          "confidence": 0.193,
-          "hypothesis": "Top candidates: ARNT, ZEB1, FEN1 (conf=19%)"
+          "hypothesis": "Top candidates: TSC1, HEXA (conf=18%)"
         },
         {
           "step": 11,
           "confidence": 0.338,
-          "hypothesis": "Top candidates: ARNT, ZEB1, FEN1 (conf=34%)"
+          "hypothesis": "Top candidates: TSC1, HEXA (conf=34%)"
         },
         {
           "step": 12,
-          "confidence": 0.46,
-          "hypothesis": "Top candidates: ARNT, ZEB1, FEN1 (conf=46%)"
+          "confidence": 0.456,
+          "hypothesis": "Top candidates: TSC1, HEXA (conf=46%)"
         },
         {
           "step": 13,
-          "confidence": 0.51,
-          "hypothesis": "qPCR validated ARNT (conf=51%)"
+          "confidence": 0.606,
+          "hypothesis": "qPCR validated TSC1 (conf=61%)"
         },
         {
           "step": 14,
-          "confidence": 0.56,
-          "hypothesis": "qPCR validated ARNT (conf=56%)"
-        },
-        {
-          "step": 15,
-          "confidence": 0.61,
-          "hypothesis": "qPCR validated ARNT (conf=61%)"
-        },
-        {
-          "step": 16,
-          "confidence": 0.66,
-          "hypothesis": "qPCR validated ARNT (conf=66%)"
-        },
-        {
-          "step": 17,
-          "confidence": 0.71,
-          "hypothesis": "qPCR validated ARNT (conf=71%)"
+          "confidence": 0.756,
+          "hypothesis": "qPCR validated TSC1 (conf=76%)"
         }
       ],
       "knowledge_graph": {
         "nodes": [
-          "ARNT",
-          "ZEB1",
-          "FEN1"
+          "HEXA",
+          "TSC1"
         ],
         "edges": [
           {
-            "source": "ARNT",
-            "target": "ZEB1",
+            "source": "HEXA",
+            "target": "TSC1",
             "weight": 3
-          },
-          {
-            "source": "FEN1",
-            "target": "ZEB1",
-            "weight": 1
-          },
-          {
-            "source": "ARNT",
-            "target": "FEN1",
-            "weight": 1
           }
         ]
       }
     },
     {
       "episode": 10,
-      "reward": 51.0,
+      "reward": 40.5,
       "steps": 15,
-      "score": 0.719,
+      "score": 0.711,
       "success": true,
-      "final_confidence": 0.847,
+      "final_confidence": 0.809,
       "true_targets": [
-        "JUN",
-        "CCNB1",
-        "BAX"
+        "HEXA",
+        "ENG",
+        "LRRK2"
       ],
       "submitted_candidates": [
-        "JUN",
-        "CCNB1"
+        "ENG",
+        "COL7A1",
+        "LRRK2"
       ],
       "matrix_shape": [
-        50,
+        30,
         3
       ],
-      "last_hint": "Preliminary evidence links DNMT3A to the pathway, but results are inconclusive.",
+      "last_hint": "Recent study: LRRK2 may be a key regulator in the observed phenotype.",
       "kg_nodes": 3,
       "experiments_done": 9,
       "action_history": [
@@ -1900,99 +1767,99 @@
           "step": 2,
           "action": 0,
           "reward": 1.4,
-          "gene_tested": "JUN",
+          "gene_tested": "ENG",
           "confidence": 0.1
         },
         {
           "step": 3,
           "action": 0,
           "reward": 1.4,
-          "gene_tested": "JUN",
+          "gene_tested": "ENG",
           "confidence": 0.1
         },
         {
           "step": 4,
           "action": 3,
           "reward": 1.4,
-          "gene_tested": "JUN",
+          "gene_tested": "ENG",
           "confidence": 0.1
         },
         {
           "step": 5,
           "action": 0,
-          "reward": 1.4,
-          "gene_tested": "JUN",
+          "reward": -2.1,
+          "gene_tested": "NF2",
           "confidence": 0.1
         },
         {
           "step": 6,
           "action": 0,
-          "reward": 1.4,
-          "gene_tested": "CCNB1",
+          "reward": -2.1,
+          "gene_tested": "COL7A1",
           "confidence": 0.1
         },
         {
           "step": 7,
           "action": 3,
           "reward": 1.4,
-          "gene_tested": "CCNB1",
+          "gene_tested": "COL7A1",
           "confidence": 0.1
         },
         {
           "step": 8,
           "action": 0,
-          "reward": 1.4,
-          "gene_tested": "JUN",
+          "reward": -2.1,
+          "gene_tested": "PAH",
           "confidence": 0.1
         },
         {
           "step": 9,
           "action": 0,
           "reward": 1.4,
-          "gene_tested": "CCNB1",
+          "gene_tested": "LRRK2",
           "confidence": 0.1
         },
         {
           "step": 10,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "CCNB1",
-          "confidence": 0.266
+          "gene_tested": "LRRK2",
+          "confidence": 0.237
         },
         {
           "step": 11,
           "action": 2,
           "reward": 4.9,
-          "gene_tested": "CCNB1",
-          "confidence": 0.397
+          "gene_tested": "LRRK2",
+          "confidence": 0.359
         },
         {
           "step": 12,
           "action": 1,
           "reward": 2.9,
-          "gene_tested": "JUN",
-          "confidence": 0.547
+          "gene_tested": "ENG",
+          "confidence": 0.509
         },
         {
           "step": 13,
           "action": 1,
           "reward": 2.9,
-          "gene_tested": "JUN",
-          "confidence": 0.697
+          "gene_tested": "ENG",
+          "confidence": 0.659
         },
         {
           "step": 14,
           "action": 1,
           "reward": 2.9,
-          "gene_tested": "JUN",
-          "confidence": 0.847
+          "gene_tested": "ENG",
+          "confidence": 0.809
         },
         {
           "step": 15,
           "action": 5,
           "reward": 19.9,
-          "gene_tested": "JUN",
-          "confidence": 0.847
+          "gene_tested": "ENG",
+          "confidence": 0.809
         }
       ],
       "hypothesis_history": [
@@ -2003,40 +1870,63 @@
         },
         {
           "step": 10,
-          "confidence": 0.266,
-          "hypothesis": "Top candidates: JUN, CCNB1 (conf=27%)"
+          "confidence": 0.237,
+          "hypothesis": "Top candidates: ENG, LRRK2, COL7A1 (conf=24%)"
         },
         {
           "step": 11,
-          "confidence": 0.397,
-          "hypothesis": "Top candidates: JUN, CCNB1 (conf=40%)"
+          "confidence": 0.359,
+          "hypothesis": "Top candidates: ENG, LRRK2, COL7A1 (conf=36%)"
         },
         {
           "step": 12,
-          "confidence": 0.547,
-          "hypothesis": "qPCR validated JUN (conf=55%)"
+          "confidence": 0.509,
+          "hypothesis": "qPCR validated ENG (conf=51%)"
         },
         {
           "step": 13,
-          "confidence": 0.697,
-          "hypothesis": "qPCR validated JUN (conf=70%)"
+          "confidence": 0.659,
+          "hypothesis": "qPCR validated ENG (conf=66%)"
         },
         {
           "step": 14,
-          "confidence": 0.847,
-          "hypothesis": "qPCR validated JUN (conf=85%)"
+          "confidence": 0.809,
+          "hypothesis": "qPCR validated ENG (conf=81%)"
         }
       ],
       "knowledge_graph": {
         "nodes": [
-          "JUN",
-          "CCNB1"
+          "NF2",
+          "COL7A1",
+          "ENG",
+          "LRRK2",
+          "PAH"
         ],
         "edges": [
           {
-            "source": "CCNB1",
-            "target": "JUN",
-            "weight": 4
+            "source": "ENG",
+            "target": "NF2",
+            "weight": 1
+          },
+          {
+            "source": "COL7A1",
+            "target": "NF2",
+            "weight": 1
+          },
+          {
+            "source": "COL7A1",
+            "target": "PAH",
+            "weight": 1
+          },
+          {
+            "source": "LRRK2",
+            "target": "PAH",
+            "weight": 1
+          },
+          {
+            "source": "ENG",
+            "target": "LRRK2",
+            "weight": 1
           }
         ]
       }
@@ -2055,8 +1945,8 @@
       "time_limit": 0
     },
     "dataset": {
-      "name": "",
-      "source": "synthetic"
+      "name": "rare_disease_panel",
+      "source": "preloaded"
     },
     "prior_knowledge": {
       "associations": [],
@@ -2071,7 +1961,7 @@
     },
     "scenario": {
       "difficulty": "medium",
-      "domain": "gene_expression",
+      "domain": "synthetic_biology",
       "max_steps": 50,
       "num_episodes": 10,
       "objective": "Identify Key Regulator Genes",

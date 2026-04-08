@@ -8,8 +8,8 @@ constraints:
   noise_level: 2.0
   time_limit: 0
 dataset:
-  name: ''
-  source: synthetic
+  name: rare_disease_panel
+  source: preloaded
 prior_knowledge:
   associations: []
   literature_hints: []
@@ -21,7 +21,7 @@ rewards:
   useless_experiment_penalty: -2.0
 scenario:
   difficulty: medium
-  domain: gene_expression
+  domain: synthetic_biology
   max_steps: 50
   num_episodes: 10
   objective: Identify Key Regulator Genes
